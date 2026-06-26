@@ -1,0 +1,218 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:white;
+color:#333;
+}
+
+nav{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 80px;
+position:sticky;
+top:0;
+background:white;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+}
+
+.logo{
+
+font-size:30px;
+font-weight:700;
+color:#d6001c;
+
+}
+
+nav ul{
+
+display:flex;
+list-style:none;
+gap:40px;
+
+}
+
+nav a{
+
+text-decoration:none;
+color:#333;
+font-weight:500;
+
+}
+
+.hero{
+
+display:flex;
+align-items:center;
+justify-content:space-around;
+padding:100px 10%;
+min-height:100vh;
+
+}
+
+.hero img{
+
+width:380px;
+border-radius:20px;
+box-shadow:0 10px 20px rgba(0,0,0,.15);
+
+}
+
+.hero h1{
+
+font-size:55px;
+
+}
+
+.hero h2{
+
+color:#d6001c;
+margin:15px 0;
+
+}
+
+.hero p{
+
+line-height:30px;
+margin-bottom:30px;
+
+}
+
+.btn{
+
+background:#d6001c;
+padding:15px 35px;
+color:white;
+text-decoration:none;
+border-radius:30px;
+
+}
+
+section{
+
+padding:80px 10%;
+
+}
+
+section h2{
+
+text-align:center;
+margin-bottom:40px;
+font-size:35px;
+
+}
+
+.cards{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+
+}
+
+.card{
+
+background:white;
+padding:40px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+}
+
+.card h3{
+
+font-size:40px;
+color:#d6001c;
+
+}
+
+.cars{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+
+}
+
+.car{
+
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+}
+
+.car img{
+
+width:100%;
+height:180px;
+object-fit:cover;
+
+}
+
+.car h3{
+
+padding:15px;
+
+}
+
+.car p{
+
+padding:0 15px 20px;
+
+}
+
+#contact{
+
+text-align:center;
+
+}
+
+footer{
+
+background:#f7f7f7;
+text-align:center;
+padding:30px;
+margin-top:40px;
+
+}
+
+@media(max-width:900px){
+
+.hero{
+
+flex-direction:column;
+text-align:center;
+
+}
+
+.hero img{
+
+margin-top:40px;
+width:280px;
+
+}
+
+nav{
+
+padding:20px;
+
+}
+
+nav ul{
+
+gap:15px;
+
+}
+
+}
